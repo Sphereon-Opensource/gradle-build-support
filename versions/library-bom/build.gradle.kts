@@ -172,6 +172,10 @@ dependencies {
         api("com.azure:azure-security-keyvault-certificates:4.8.3")
         api("com.azure:azure-security-keyvault-keys:4.10.7")
 
+        // AWS SDK for Kotlin (FIPS 204 ML-DSA + FIPS 203 ML-KEM KMS support)
+        api("aws.sdk.kotlin:bom:1.9.52")
+        api("aws.sdk.kotlin:kms:1.9.52")
+
 
         // Apps, todo move to separate bom
         api("androidx.core:core-ktx:1.16.0")
