@@ -97,7 +97,7 @@ dependencies {
         api("com.google.protobuf:protoc:4.29.3")
         api("io.grpc:protoc-gen-grpc-java:1.70.0")
         api("io.grpc:protoc-gen-grpc-kotlin:1.4.1")
-        api("aws.sdk.kotlin:version-catalog:1.6.107")
+        api("aws.sdk.kotlin:version-catalog:1.9.52")
     }
 }
 
