@@ -272,9 +272,10 @@ dependencies {
         api("io.grpc:grpc-api:1.76.0")
         api("com.google.protobuf:protobuf-kotlin:4.29.3")
 
-        // XML / Trust
-        api("io.github.pdvrieze.xmlutil:core:0.91.3")
-        api("io.github.pdvrieze.xmlutil:serialization:0.91.3")
+        // XML / Trust / SOAP
+        api("io.github.pdvrieze.xmlutil:core:1.0.2")
+        api("io.github.pdvrieze.xmlutil:serialization:1.0.2")
+        api("org.apache.wss4j:wss4j-ws-security-dom:4.0.3")
 
         // Crypto (Bouncy Castle)
         api("org.bouncycastle:bcprov-jdk18on:1.85.2")
